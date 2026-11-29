@@ -1,8 +1,8 @@
-# Nikhil's Data Analytics Portfolio
+# Nikhil's Portfolio
 
-### Python | SQL | Power BI | Tableau
+### Python | SQL | Power BI | Tableau | Machine Learning
 
-Welcome to my Data Analytics Portfolio.
+Welcome to my Portfolio.
 
 This repository showcases my end-to-end data analytics projects, covering data preparation, exploratory analysis, SQL business analysis, dashboard development and actionable business insights.
 
@@ -13,9 +13,37 @@ This repository showcases my end-to-end data analytics projects, covering data p
 
 ## Project Order
 
-1. [O-list](assets/projects/olist/)
-2. [Bike Rental](assets/projects/bike-rental/)
-3. [Netflix](assets/projects/netflix/)
+1. [CareLoop](assets/projects/careloop/)
+2. [O-list](assets/projects/olist/)
+3. [Bike Rental](assets/projects/bike-rental/)
+4. [Netflix](assets/projects/netflix/)
+
+## 🏥 CareLoop Clinics - No-Show Guard
+
+**Tools:** Python | SQL | Scikit-learn | Gemini API
+
+An end-to-end analysis and prediction project on **990 cleaned clinic appointment records** to understand which appointments are most likely to be missed, why patients miss them and where a clinic should focus follow-up first.
+
+### Key Areas
+
+- Data cleaning and lead-time calculation (1,020 raw records to 990 usable records)
+- SQL analysis of no-show rates by lead time, clinic and month
+- Logistic Regression risk model (cross-validation ROC-AUC 0.774, threshold 0.35)
+- Gemini API analysis of patient follow-up notes with Pydantic validation
+
+### Project Files
+
+📊 [View Project](assets/projects/careloop/)
+
+💻 [Data Cleaning](assets/projects/careloop/01_ingest_clean.ipynb)
+
+🗄️ [SQL Analysis](assets/projects/careloop/02_queries.sql)
+
+🤖 [Machine Learning](assets/projects/careloop/03_model.ipynb)
+
+✨ [GenAI Analysis](assets/projects/careloop/04_genai.ipynb)
+
+---
 
 ## 🛒 Olist Brazilian E-Commerce Analytics
 
@@ -140,11 +168,12 @@ The goal is to move beyond charts and numbers and translate data into findings t
 
 # Projects Overview
 
-| **Project**                                           | **Domain**     | **Tools**             | **Focus**                                                   |
-| ----------------------------------------------------- | -------------- | --------------------- | ----------------------------------------------------------- |
-| Olist Brazilian E-Commerce Analytics                  | E-Commerce     | Python, SQL, Power BI | Sales, customers, delivery, products & business performance |
-| Bike Rental Demand & Usage Analysis                   | Transportation | Python, SQL, Tableau  | Demand, weather, seasonality & customer behavior            |
-| Netflix Customer, Subscription & Engagement Analytics | Streaming      | Python, SQL, Power BI | Customers, subscriptions, content & engagement              |
+| **Project**                                           | **Domain**     | **Tools**                             | **Focus**                                                       |
+| ----------------------------------------------------- | -------------- | ------------------------------------- | --------------------------------------------------------------- |
+| CareLoop Clinics - No-Show Guard                      | Healthcare     | Python, SQL, Scikit-learn, Gemini API | No-show risk, SQL analysis, ML prediction & GenAI note analysis |
+| Olist Brazilian E-Commerce Analytics                  | E-Commerce     | Python, SQL, Power BI                 | Sales, customers, delivery, products & business performance     |
+| Bike Rental Demand & Usage Analysis                   | Transportation | Python, SQL, Tableau                  | Demand, weather, seasonality & customer behavior                |
+| Netflix Customer, Subscription & Engagement Analytics | Streaming      | Python, SQL, Power BI                 | Customers, subscriptions, content & engagement                  |
 
 ---
 
@@ -160,5 +189,3 @@ I enjoy working across the complete analytics process — from cleaning and anal
 📧 Email: shah1534nikhil@gmail.com
 
 🔗 [LinkedIn](https://www.linkedin.com/in/nikhil-shah-b6908825a/)
-
-
