@@ -4,7 +4,7 @@
 
 Welcome to my Portfolio.
 
-This repository showcases my end-to-end data analytics projects, covering data preparation, exploratory analysis, SQL business analysis, dashboard development and actionable business insights.
+This repository showcases my end-to-end data analytics and machine learning projects, covering data preparation, exploratory analysis, SQL business analysis, predictive modeling, GenAI-based  analysis, dashboard development and actionable business insights.
 
 ---
 
@@ -131,6 +131,7 @@ An end-to-end analysis using **simulated Netflix-style customer data** to unders
 - NumPy
 - Exploratory Data Analysis
 - Data Cleaning
+- Statistical Analysis
 - Feature Engineering
 
 ### Database & Querying
@@ -148,6 +149,13 @@ An end-to-end analysis using **simulated Netflix-style customer data** to unders
 - KPI Development
 - Data Storytelling
 
+### Machine Learning & GenAI
+
+- Scikit-learn
+- Logistic Regression, Decision Tree, Random Forest
+- Model Evaluation (ROC-AUC, F1-score, threshold tuning)
+- Gemini API with Pydantic validation
+
 ### Tools
 
 - Jupyter Notebook
@@ -156,13 +164,17 @@ An end-to-end analysis using **simulated Netflix-style customer data** to unders
 
 ---
 
-# Analytics Workflow
+# Analytics & Data Science Workflow
 
-My projects generally follow this workflow:
+My analytics projects generally follow this workflow:
 
 **Raw Data → Data Cleaning → Python Analysis → SQL Analysis → Dashboard → Business Insights → Recommendations**
 
-The goal is to move beyond charts and numbers and translate data into findings that can support business decisions.
+My machine learning project extends it:
+
+**Raw Data → Data Cleaning → SQL Analysis → Feature Engineering → Model Training & Evaluation → GenAI Analysis → Recommendations**
+
+The goal is to move beyond charts and numbers and translate data into findings and predictions that can support business decisions.
 
 ---
 
@@ -179,9 +191,9 @@ The goal is to move beyond charts and numbers and translate data into findings t
 
 # About Me
 
-I am building my skills in **Data Analytics**, with a focus on turning raw data into clear insights and practical business recommendations.
+I am a fresher building my skills in  **Data Science**, with a focus on turning raw data into clear insights, predictive models and practical business recommendations.
 
-I enjoy working across the complete analytics process — from cleaning and analyzing data to creating dashboards and communicating findings.
+I enjoy working across the complete process, from cleaning and analyzing data to building dashboards, training and evaluating models, and communicating findings.
 
 
 # Connect With Me
@@ -189,3 +201,7 @@ I enjoy working across the complete analytics process — from cleaning and anal
 📧 Email: shah1534nikhil@gmail.com
 
 🔗 [LinkedIn](https://www.linkedin.com/in/nikhil-shah-b6908825a/)
+
+💻 [GitHub](https://github.com/NikhilShah15)
+
+🌐 [Portfolio Website](https://nikhilshah15.github.io/portfolio/)
